@@ -29,3 +29,12 @@ Le versionnage du bucket S3 permet de conserver les anciennes versions d'un mêm
 Le retour à `eps-assistant:v1` a été rapide, car le modèle était déjà installé dans Ollama. Il n'était donc pas nécessaire de le télécharger depuis S3 ni de le recréer.
 
 Avec 20 versions successives, il faudrait surveiller l'espace disque de l'instance EC2, supprimer les anciens modèles inutilisés dans Ollama et conserver les versions nécessaires dans S3 pour permettre un rollback.
+## Bonus A - Bascule directe entre v1 et v2
+
+La bascule directe entre eps-assistant:v1 et
+mon-assistant:v2 a été réalisée depuis l'instance EC2,
+sans nouveau commit ni reconstruction de l'image Docker.
+
+Les deux modèles ont répondu à la même question
+sur la procédure d'inscription.
+Le nom du modèle est affiché sous chaque réponse.
