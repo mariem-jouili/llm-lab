@@ -19,7 +19,7 @@ ollama() {
 
 echo "== Modèle demandé : $NOM"
 
-if ollama list | grep -q "^$NOM "; then
+if ollama show "$NOM" >/dev/null 2>&1; then
     echo "Déjà présent dans Ollama : rien à télécharger"
 else
     echo "== 1/3 Téléchargement depuis le registre : $MODEL_S3"
