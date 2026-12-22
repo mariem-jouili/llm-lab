@@ -38,3 +38,19 @@ sans nouveau commit ni reconstruction de l'image Docker.
 Les deux modèles ont répondu à la même question
 sur la procédure d'inscription.
 Le nom du modèle est affiché sous chaque réponse.
+### 10.5 - Bascule directe ou bascule par commit ?
+
+**Quel modèle était en service après le dernier commit,
+et pourquoi ?**
+
+Le modèle mon-assistant:v2 était en service après
+le dernier commit, car le pipeline CI/CD utilise
+la configuration définie dans deploy/modele.env.
+
+**Pourquoi préfère-t-on la bascule par commit
+en production ?**
+
+La bascule par commit garantit la traçabilité,
+l'automatisation, la reproductibilité et l'exécution
+des tests avant le déploiement. Elle facilite également
+le rollback et la synchronisation entre GitHub et EC2.
