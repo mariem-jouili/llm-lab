@@ -4,11 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Assistant de Abdallah Khemais</title>
+  footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #888;
+    border-top: 1px solid var(--bord);
+}
 <style>
   :root { color-scheme: light dark; --bord: #8884; --accent: #be185d; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; display: flex; flex-direction: column; height: 100vh; }
-  header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--accent); color: #fff; }
+ body { margin: 0; font: 16px/1.5 "Trebuchet MS", sans-serif; display: flex; flex-direction: column; height: 100vh; }
+ header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--accent); color: #fff; }
  header h1 small { font-size: 13px; font-weight: 400; opacity: .8; margin-left: 8px; }
   header input { background: #fff; color: #111; border: 0; }
   #etat { font-size: 13px; opacity: .8; }
@@ -38,6 +45,9 @@
   <textarea id="question" placeholder="Posez une question…" required></textarea>
   <button id="envoyer">Envoyer</button>
 </form>
+  <footer>
+    © 2026 Abdallah Khemais | Assistant IA - Polytech Sousse
+</footer>
 <script>
 const fil = document.getElementById('fil'), form = document.getElementById('saisie');
 const question = document.getElementById('question'), bouton = document.getElementById('envoyer');
