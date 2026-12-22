@@ -116,6 +116,7 @@ form.addEventListener('submit', async (e) => {
 question.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); }
 });
+bulle('assistant', "Bonjour et bienvenue ! Je suis votre assistant de l'École Polytechnique de Sousse. Saisissez votre code d'accès en haut à droite, puis posez vos questions sur les formations, les admissions et la vie étudiante.");
 etat(); setInterval(etat, 15000);
 </script>
 </body>
