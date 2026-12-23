@@ -54,3 +54,46 @@ La bascule par commit garantit la traçabilité,
 l'automatisation, la reproductibilité et l'exécution
 des tests avant le déploiement. Elle facilite également
 le rollback et la synchronisation entre GitHub et EC2.
+
+## Validation finale du projet
+
+La vérification finale de l'application déployée sur AWS EC2 a été réalisée avec succès.
+
+### Modèles installés dans Ollama
+
+Les cinq modèles attendus sont présents :
+
+- `llama3.2:3b` : modèle de base.
+- `eps-assistant:latest` : modèle fine-tuné initial.
+- `eps-assistant:v1` : première version.
+- `mon-assistant:v2` : deuxième version.
+- `bge-m3:latest` : modèle d'embedding pour le RAG.
+
+### État des conteneurs Docker
+
+Les deux conteneurs `llm-app-1` et `llm-ollama-1` sont opérationnels.
+
+### Vérification de l'API Health
+
+| Paramètre | Résultat |
+|---|---|
+| Application | OK |
+| Version déployée | `0ac10ad` |
+| Modèle actif | `mon-assistant:v2` |
+| Modèle prêt | Oui |
+| RAG activé | Oui |
+| Modèle d'embedding | `bge-m3` |
+| Embedding prêt | Oui |
+| Passages indexés | 54 |
+
+Après le redémarrage de l'instance EC2, l'indexation du RAG avait été reportée à cause d'une erreur de connexion avec Ollama.
+
+Le redémarrage du conteneur de l'application a permis de résoudre ce problème et d'indexer les 54 passages documentaires.
+
+### Conclusion
+
+L'application est déployée sur AWS EC2 avec un pipeline CI/CD automatisé, un registre de modèles Amazon S3, un mécanisme de rollback et un système RAG opérationnel.
+
+Le bonus A concernant la bascule directe entre les modèles v1 et v2 a été réalisé avec succès.
+
+Le bonus B n'a pas été réalisé, car la voie B de la partie 6 a été choisie.
