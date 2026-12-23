@@ -97,3 +97,17 @@ L'application est déployée sur AWS EC2 avec un pipeline CI/CD automatisé, un 
 Le bonus A concernant la bascule directe entre les modèles v1 et v2 a été réalisé avec succès.
 
 Le bonus B n'a pas été réalisé, car la voie B de la partie 6 a été choisie.
+### Test final du RAG
+
+Le chatbot a correctement répondu à une question
+concernant la session d'examens TEF Canada.
+
+- Date : 14 novembre 2026.
+- Horaires : de 8 h à 16 h.
+- Source principale : Événements.
+- Score de similarité : 0.76.
+- Modèle actif : mon-assistant:v2.
+- Version déployée lors du test : 2ceb08c.
+
+Ce test confirme le bon fonctionnement du RAG
+après le redémarrage de l'instance EC2.
